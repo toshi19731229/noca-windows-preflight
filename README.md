@@ -47,6 +47,7 @@ python -m unittest discover -s tests -v
 
 - 無料解説記事（Zenn）: https://zenn.dev/cerezohack/articles/c8bf786b434441
 - 教科書ガイド（Zenn Book・¥2,000）: https://zenn.dev/cerezohack/books/4a0ff7909d3890
+- 実行スターターキット完成版（BOOTH・初回モニター価格 ¥4,800）: https://crzhck.booth.pm/items/9544634
 - CloudInfra Kit Lab（BOOTH ショップ）: https://crzhck.booth.pm/
 
 ## ライセンス
