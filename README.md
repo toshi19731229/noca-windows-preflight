@@ -2,6 +2,8 @@
 
 Windows 11 + WSL2 + Docker Desktop 上の **NVIDIA NOCA Lite（`v0.0.1` / OpenShell `v0.1.4`）** 環境を、**100% ReadOnly（変更ゼロ）・15 秒・単一ファイル（標準ライブラリのみ）** で事前診断する MIT ライセンスの CLI ツールです。
 
+![noca-windows-preflight 15 秒 ReadOnly 事前診断 --demo 出力イメージ](docs/images/demo_cli_preview.png)
+
 ## 診断できる 3 つの典型トラブル
 
 1. **PC / Docker 再起動後の環境・所有権ラベルドリフト**
@@ -42,6 +44,10 @@ python -m unittest discover -s tests -v
 | `POST /actions` 6 倍速リプレイヤー・HTML レポート | × | 抜粋解説 | ◎ |
 | 再起動ワンコマンド自動復旧（`.ps1` + `.sh`） | ×（診断のみ） | 解説掲載 | ◎（3 モード統合） |
 | AWS 不要ローカルダミー VDI デモ・テスト 20+ 件 | × | × | ◎ |
+
+### BOOTH 実行スターターキット（完成版 ZIP・テスト 22 件・ダミー VDI デモ同梱）全体像
+
+![NVIDIA NOCA Lite WorkSpaces/VDI 安全自動化スターターキット全体構成](docs/images/starter_kit_overview.png)
 
 ## 関連リンク
 
